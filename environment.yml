@@ -1,0 +1,21 @@
+name: opv-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pandas=2.3.0
+  - numpy=2.2.6
+  - matplotlib=3.10.3
+  - scikit-learn=1.7.0
+  - rdkit=2025.03.1
+  - xgboost=3.1.2
+  - optuna=4.4.0
+  - jupyter
+  - ipykernel
+  - seaborn
+  - joblib
+  - openpyxl  # For reading Excel files
+  - pip
+  - pip:
+    - # Add any pip-only packages here if needed
