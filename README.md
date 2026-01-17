@@ -213,7 +213,7 @@ Most important molecular descriptors identified:
 - **Optuna**: Akiba, T., et al. (2019). Optuna: A next-generation hyperparameter optimization framework. *Proceedings of KDD*, 2623-2631.
 - **HOPV Dataset**: Harvard University Clean Energy Project, Department of Chemistry and Chemical Biology
 
-For detailed methodology and results, see `docs/Report_Template_1B.pdf`.
+For detailed methodology and results, see `docs/Report_Template.pdf`.
 
 ## 📄 License
 
