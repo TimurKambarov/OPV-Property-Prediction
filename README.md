@@ -63,7 +63,7 @@ The project uses molecular data from multiple sources:
 ### Option 1: Using Conda (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/OPV-Property-Prediction.git
+git clone https://github.com/TimurKambarov/OPV-Property-Prediction.git
 cd OPV-Property-Prediction
 
 # Create conda environment
@@ -74,7 +74,7 @@ conda activate opv-env
 ### Option 2: Using pip
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/OPV-Property-Prediction.git
+git clone https://github.com/TimurKambarov/OPV-Property-Prediction.git
 cd OPV-Property-Prediction
 
 # Install dependencies
